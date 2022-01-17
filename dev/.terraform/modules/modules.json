@@ -1,0 +1,1 @@
+{"Modules":[{"Key":"my_compute","Source":"../module/compute_engine","Dir":"../module/compute_engine"},{"Key":"my_vpc","Source":"../module/vpc","Dir":"../module/vpc"},{"Key":"","Source":"","Dir":"."}]}
